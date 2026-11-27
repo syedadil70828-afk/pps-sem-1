@@ -1,0 +1,8 @@
+#include<stdio.h>
+int main()
+{
+char str[] = "Geeks";
+printf("the string is:%s\n",str);
+return 0;
+
+}
